@@ -1,3 +1,3 @@
 # campus-cafe
-- tea price 20$
+- tea price 7$
 - coffee price 5$
